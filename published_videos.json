@@ -3120,5 +3120,43 @@
         "reason": "Today is Saturday (2026-11-21). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Sunday (2026-11-22)."
       }
     ]
+  },
+  {
+    "filename": "Woman_playing_electric_guitar_c1c651df.mp4",
+    "published_at": "2026-11-22T00:06:41.960374+00:00",
+    "results": [
+      {
+        "status": "success",
+        "platform": "facebook",
+        "page_id": "1334980766363715",
+        "video_id": "1892674771914767",
+        "comment_id": "1892674771914767_1853182739031232",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "success",
+        "platform": "facebook_story",
+        "page_id": "1334980766363715",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "success",
+        "platform": "instagram",
+        "media_id": "17866591263696741"
+      },
+      {
+        "status": "success",
+        "platform": "instagram_story",
+        "media_id": "18509360746098364"
+      },
+      {
+        "status": "success",
+        "id": "w4fanOoTObo",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/w4fanOoTObo",
+        "title": "Vintage Rock Vibes with Kathy Shredding Six Strings \ud83c\udfb8\u26a1 #Shorts"
+      }
+    ],
+    "youtube_published_at": "2026-11-22T00:06:41.960374+00:00"
   }
 ]
