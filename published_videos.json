@@ -3158,5 +3158,43 @@
       }
     ],
     "youtube_published_at": "2026-11-22T00:06:41.960374+00:00"
+  },
+  {
+    "filename": "Woman_playing_electric_guitar_74b00c5e.mp4",
+    "published_at": "2026-11-23T00:37:47.035175+00:00",
+    "results": [
+      {
+        "status": "success",
+        "platform": "facebook",
+        "page_id": "1334980766363715",
+        "video_id": "1466951812252248",
+        "comment_id": "1466951812252248_3289043557973301",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "success",
+        "platform": "facebook_story",
+        "page_id": "1334980766363715",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "success",
+        "platform": "instagram",
+        "media_id": "17982002181141483"
+      },
+      {
+        "status": "success",
+        "platform": "instagram_story",
+        "media_id": "17954483349345162"
+      },
+      {
+        "status": "success",
+        "id": "c4jcgDM0Xfs",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/c4jcgDM0Xfs",
+        "title": "Singing Notes: Kathy's Melodic Rock Masterpiece \ud83c\udfb8\u2728 #Shorts"
+      }
+    ],
+    "youtube_published_at": "2026-11-23T00:37:47.035175+00:00"
   }
 ]
