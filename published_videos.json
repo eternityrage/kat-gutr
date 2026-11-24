@@ -3196,5 +3196,40 @@
       }
     ],
     "youtube_published_at": "2026-11-23T00:37:47.035175+00:00"
+  },
+  {
+    "filename": "Woman_playing_electric_guitar_8288c636.mp4",
+    "published_at": "2026-11-24T04:37:52.205308+00:00",
+    "results": [
+      {
+        "status": "success",
+        "platform": "facebook",
+        "page_id": "1334980766363715",
+        "video_id": "1718663776485743",
+        "comment_id": "1718663776485743_1640342776972638",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "success",
+        "platform": "facebook_story",
+        "page_id": "1334980766363715",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "success",
+        "platform": "instagram",
+        "media_id": "18379117471209544"
+      },
+      {
+        "status": "success",
+        "platform": "instagram_story",
+        "media_id": "18116292164143022"
+      },
+      {
+        "status": "skipped",
+        "platform": "youtube",
+        "reason": "Today is Tuesday (2026-11-24). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Wednesday (2026-11-25)."
+      }
+    ]
   }
 ]
