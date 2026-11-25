@@ -3231,5 +3231,43 @@
         "reason": "Today is Tuesday (2026-11-24). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Wednesday (2026-11-25)."
       }
     ]
+  },
+  {
+    "filename": "Woman_plays_electric_guitar_2b0ca87f.mp4",
+    "published_at": "2026-11-25T03:23:00.096880+00:00",
+    "results": [
+      {
+        "status": "success",
+        "platform": "facebook",
+        "page_id": "1334980766363715",
+        "video_id": "28951260441240826",
+        "comment_id": "28951260441240826_1383847720319782",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "success",
+        "platform": "facebook_story",
+        "page_id": "1334980766363715",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "success",
+        "platform": "instagram",
+        "media_id": "18085367027716243"
+      },
+      {
+        "status": "success",
+        "platform": "instagram_story",
+        "media_id": "18131859985849417"
+      },
+      {
+        "status": "success",
+        "id": "OAMqgHP9FT4",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/OAMqgHP9FT4",
+        "title": "Daily Dose of Guitar Shredding with Kathy \ud83c\udfb8\u26a1 #Shorts"
+      }
+    ],
+    "youtube_published_at": "2026-11-25T03:23:00.096880+00:00"
   }
 ]
