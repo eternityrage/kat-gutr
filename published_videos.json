@@ -3409,5 +3409,40 @@
       }
     ],
     "youtube_published_at": "2026-11-29T01:02:05.363265+00:00"
+  },
+  {
+    "filename": "Woman_playing_electric_guitar_b7813182.mp4",
+    "published_at": "2026-11-30T01:47:43.283395+00:00",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1334980766363715",
+        "error": "{\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AoKp4gPWkecmpe5_MHcT2oj\"}}",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1334980766363715",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram_story"
+      },
+      {
+        "status": "success",
+        "id": "1kFw6AivDRU",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/1kFw6AivDRU",
+        "title": "Crushing Rock Riff by Kathy! Turn It Up \ud83c\udfb8\ud83d\udd25 #Shorts"
+      }
+    ],
+    "youtube_published_at": "2026-11-30T01:47:43.283395+00:00"
   }
 ]
