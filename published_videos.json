@@ -3511,5 +3511,37 @@
       }
     ],
     "youtube_published_at": "2026-12-02T15:56:39.255932+00:00"
+  },
+  {
+    "filename": "Woman_playing_electric_guitar_a760b0f6.mp4",
+    "published_at": "2026-12-03T20:25:59.297092+00:00",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1334980766363715",
+        "error": "{\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A2y9ywDdPITnNeFI8VlTRTr\"}}",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1334980766363715",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram_story"
+      },
+      {
+        "status": "skipped",
+        "platform": "youtube",
+        "reason": "Today is Thursday (2026-12-03). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Friday (2026-12-04)."
+      }
+    ]
   }
 ]
