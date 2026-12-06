@@ -3575,5 +3575,40 @@
         "reason": "Today is Saturday (2026-12-05). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Sunday (2026-12-06)."
       }
     ]
+  },
+  {
+    "filename": "Woman_playing_electric_guitar_20261024210901_2.mp4",
+    "published_at": "2026-12-06T01:28:06.789615+00:00",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1334980766363715",
+        "error": "{\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"APbjmpQ5ilRrlPu3olkdsbM\"}}",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1334980766363715",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram_story"
+      },
+      {
+        "status": "success",
+        "id": "Lt1LCInAcgA",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/Lt1LCInAcgA",
+        "title": "This Riff Will Shake Your Speakers! \ud83d\udd0a\ud83c\udfb8\ud83d\udd25 #Shorts"
+      }
+    ],
+    "youtube_published_at": "2026-12-06T01:28:06.789615+00:00"
   }
 ]
