@@ -3610,5 +3610,40 @@
       }
     ],
     "youtube_published_at": "2026-12-06T01:28:06.789615+00:00"
+  },
+  {
+    "filename": "Woman_playing_electric_guitar_20261023132007.mp4",
+    "published_at": "2026-12-07T01:43:20.809096+00:00",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1334980766363715",
+        "error": "{\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Ao4x3PZJVDXl0P4dejvYDOM\"}}",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1334980766363715",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram_story"
+      },
+      {
+        "status": "success",
+        "id": "cDh2t0zZmJ8",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/cDh2t0zZmJ8",
+        "title": "The Most Expressive Solo You'll Hear Today \ud83c\udfb8\ud83d\udc96 #Shorts"
+      }
+    ],
+    "youtube_published_at": "2026-12-07T01:43:20.809096+00:00"
   }
 ]
