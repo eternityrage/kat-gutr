@@ -3677,5 +3677,40 @@
         "reason": "Today is Tuesday (2026-12-08). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Wednesday (2026-12-09)."
       }
     ]
+  },
+  {
+    "filename": "Woman_playing_electric_guitar_20261012140125_7.mp4",
+    "published_at": "2026-12-09T04:33:07.796191+00:00",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1334980766363715",
+        "error": "{\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AQbdja0s8BiMlylNGLJKRGt\"}}",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1334980766363715",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram_story"
+      },
+      {
+        "status": "success",
+        "id": "BBIKs0dRUBI",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/BBIKs0dRUBI",
+        "title": "Singing Notes: Kathy's Melodic Rock Masterpiece \ud83c\udfb8\u2728 #Shorts"
+      }
+    ],
+    "youtube_published_at": "2026-12-09T04:33:07.796191+00:00"
   }
 ]
