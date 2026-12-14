@@ -3846,5 +3846,40 @@
       }
     ],
     "youtube_published_at": "2026-12-13T08:23:06.985587+00:00"
+  },
+  {
+    "filename": "Woman_playing_electric_guitar_38cfc3c5.mp4",
+    "published_at": "2026-12-14T08:54:04.764957+00:00",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1334980766363715",
+        "error": "{\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A_L4dWFpBBWfKjnvPI8Muiq\"}}",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1334980766363715",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram_story"
+      },
+      {
+        "status": "success",
+        "id": "GbeQ6gTlJyw",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/GbeQ6gTlJyw",
+        "title": "When Six Strings Sing: Kathy's Emotional Solo \ud83c\udfb8\ud83d\udd4a\ufe0f #Shorts"
+      }
+    ],
+    "youtube_published_at": "2026-12-14T08:54:04.764957+00:00"
   }
 ]
