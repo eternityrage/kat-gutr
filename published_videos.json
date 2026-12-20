@@ -4079,5 +4079,40 @@
         "reason": "Today is Saturday (2026-12-19). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Sunday (2026-12-20)."
       }
     ]
+  },
+  {
+    "filename": "Woman_plays_electric_guitar_20261023132007.mp4",
+    "published_at": "2026-12-20T23:03:14.924184+00:00",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1334980766363715",
+        "error": "{\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A6XTrqYojrXlK2s__0ozMqM\"}}",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1334980766363715",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram_story"
+      },
+      {
+        "status": "success",
+        "id": "hLrUKBvlBJc",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/hLrUKBvlBJc",
+        "title": "Pure Electric Passion: Kathy's Guitar Session \ud83c\udfb8\ud83d\udd25 #Shorts"
+      }
+    ],
+    "youtube_published_at": "2026-12-20T23:03:14.924184+00:00"
   }
 ]
