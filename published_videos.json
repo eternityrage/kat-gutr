@@ -4245,5 +4245,40 @@
         "reason": "Today is Thursday (2026-12-24). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Friday (2026-12-25)."
       }
     ]
+  },
+  {
+    "filename": "Woman_playing_transparent_guitar_20261026042608.mp4",
+    "published_at": "2026-12-25T23:41:45.125436+00:00",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1334980766363715",
+        "error": "{\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AhN9Ik6tWMAuex-giKo_RKh\"}}",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1334980766363715",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram_story"
+      },
+      {
+        "status": "success",
+        "id": "8pF56MOWqEs",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/8pF56MOWqEs",
+        "title": "Flying V Madness: Raw Rock & Roll Riffs! \ud83c\udfb8\ud83d\udca5 #Shorts"
+      }
+    ],
+    "youtube_published_at": "2026-12-25T23:41:45.125436+00:00"
   }
 ]
