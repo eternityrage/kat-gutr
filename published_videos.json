@@ -4446,5 +4446,40 @@
         "reason": "Today is Thursday (2026-12-31). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Friday (2027-01-01)."
       }
     ]
+  },
+  {
+    "filename": "Woman_playing_electric_guitar_20261023132007.mp4",
+    "published_at": "2027-01-01T01:11:02.171504+00:00",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1334980766363715",
+        "error": "{\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Aymux70MpLw92gsd348C0hd\"}}",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1334980766363715",
+        "page_name": "Kathy's Guitar"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram_story"
+      },
+      {
+        "status": "success",
+        "id": "oBY0m2miTtw",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/oBY0m2miTtw",
+        "title": "Vintage Rock Vibes with Kathy Shredding Six Strings \ud83c\udfb8\u26a1 #Shorts"
+      }
+    ],
+    "youtube_published_at": "2027-01-01T01:11:02.171504+00:00"
   }
 ]
